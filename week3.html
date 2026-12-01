@@ -1,5 +1,5 @@
 <html>
-<!--Version 7.1 -->
+<!--Version 7.2 -->
   <head>
     <title>Carmina Burana by Carl Orff, Week 3</title>
 
@@ -42,7 +42,7 @@
         </div>
         <p>Information about vocal parts and instruments presented in the score is encoded differently in these two standards. I will compare how the 'Soprano' voice is encoded in both of them.</p>
         <p>*.musicxml has a dedicated element <code>&lt;part-list>&gt;</code> the child <code>&lt;score-part id="P1"&gt;</code> of which contains nested elements related to Soprano (<code>&lt;instrument-name&gt;</code>, <code>&lt;instrument-sound&gt;</code> + info about MIDI realisation of this voice). *.mei encodes this information through the <code>&lt;staffDef&gt;</code> element, which has nested elements <code>&lt;label&gt;</code> (Soprano) as well as other important music data related to that part - clef, key signature and time signature (<code>&lt;clef&gt;</code>, <code>&lt;keySig&gt;</code>, and <code>&lt;meterSig&gt;</code>, respectively). *.musicxml holds this information in a separate element <code>&lt;part id="P1"&gt;</code> (which corresponds to <code>id="P1"</code> of a <code>&lt;score-part&gt;</code> element), among whose children are <code>&lt;key&gt;</code>, <code>&lt;time&gt;</code>, and <code>&lt;clef&gt;</code>.</p>
-        <p>On the one hand, having this information inside one element, as in MEI, is convenient - this option is more human-readable. On the other hand, <em>O Fortuna</em> is a great example where clefs and time signatures change after the first few bars, so that is not some constant characteristic of a voice/instrument and there is its own logic of having that next to the relevant notes, not in the initial description of voices/instruments. </p>
+        <p>On the one hand, having this information inside one element, as in MEI, is convenient - this option is more human-readable. On the other hand, 'O Fortuna' is a great example where clefs and time signatures change after the first few bars, so that is not some constant characteristic of a voice/instrument, and there is its own logic of having that next to the relevant notes, not in the initial description of voices/instruments. </p>
         
         <figure class="figure mt-8">
           <img src="images/musicxml_part_definition.png" class="img-fluid rounded-3" width="600" alt="Part definition in *.musicxml">
