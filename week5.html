@@ -1,5 +1,5 @@
 <html>
-<!--Version 4.3 -->
+<!--Version 5.0 -->
   <head>
     <title>Carmina Burana by Carl Orff, Week 5</title>
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -15,7 +15,6 @@
       <div class="mt-12">
         <h1>Week 5. MEI and metadata</h1>
       </div>
-      <p style="background-color: yellow;">[TO DO: add reflection]</p>
           
       <div class="mt-12">    
         <h2>1. Creating a metadata schema</h2>
@@ -96,6 +95,12 @@
 
       <p><b>My modified MEI file:</b> <a href="/MCA-2026/data/o_fortuna_with_header.mei" target="_blank">o_fortuna_with_header.mei</a></p>
 
+      <div class="mt-12">
+        <h2>Reflection</h2>
+      </div>
+
+      <p>To my mind, the greatest drawback of the MEI format is that information might (and probably in some cases should) be repeated in several places in the same file. For example, the possibility (and maybe necessity for some projects) to define the composer’s name in three different elements does not seem to be sustainable and rigorous enough in terms of information organisation. If the composer is also a publisher of the MEI file, then that person’s name has 5 possible locations. But what if there was a mistake in the spelling of the name? Or it was discovered that the composer has been attributed erroneously. Editing all the occurrences of the name can prove to be very cumbersome and could generate further mistakes. I think that databases provide better organisation for data that can have repeated entries, since then it is possible to create a separate table for the names, in our example, and then refer to that information using numerical keys instead of spelling the names in full each time.</p>
+      
       <div class="mt-12">
         <h2>AI Use</h2>
       </div>
